@@ -3,3 +3,8 @@ node_modules/
 bundle.*
 .DS_Store
 .idea
+
+# env files (restored by security fix)
+.env
+.env.*
+!.env.example
