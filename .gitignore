@@ -2,3 +2,7 @@ dist/
 node_modules/
 bundle.*
 .DS_Store
+# env files (restored by security fix)
+.env
+.env.*
+!.env.example
